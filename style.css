@@ -1,0 +1,35 @@
+/* Custom CSS file - separate as required */
+
+
+.hero {
+  background: lightblue;
+  background-size: cover;
+  background-position: center;
+}
+
+.skill {
+  background-color: #10b981;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 9999px;
+  font-size: 0.9rem;
+}
+
+.project-card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+  transition: all 0.6s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 10px -3px rgb(0 0 0 / 0.1);
+}
+
+
+/* Make it responsive */
+@media (max-width: 768px) {
+  .hero h2 { font-size: 2.5rem; }
+}
